@@ -1,0 +1,425 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  @font-face {
+    font-family: "Montserrat";
+    src: url("./assets/fonts/Montserrat-Thin.woff2") format("woff2");
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "Montserrat";
+    src: url("./assets/fonts/Montserrat-Medium.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "Montserrat";
+    src: url("./assets/fonts/Montserrat-Light.woff2") format("woff2");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+  }
+}
+
+@layer components {
+  body {
+    font-family: "Montserrat";
+    font-weight: 300;
+  }
+
+  /**Секция 1**/
+  h1 {
+    text-shadow: 0.1875rem -0.125rem 0.5rem #000000;
+  }
+
+  .subtilte-shadow {
+    text-shadow: 0.5625rem 0.25rem 0.4375rem #000000;
+  }
+
+  .price-shadow {
+    text-shadow: -0.1875rem 0rem 0.1875rem rgba(0, 0, 0, 0.95);
+  }
+
+  .hero-btn {
+    font-size: 2.8rem;
+    line-height: 1;
+    text-shadow: 0rem 0rem 0.625rem rgba(0, 0, 0, 0.3);
+    box-shadow: 0rem 0rem 0.9375rem 0.6875rem rgba(0, 0, 0, 0.5);
+    background-color: rgba(255, 230, 186, 0.78);
+    padding: 0.45rem 1.5rem 0.45rem 1.5rem;
+    border-radius: 2.4375rem;
+    color: #000000;
+    transition:
+      color 0.3s,
+      transform 0.3s,
+      background-color 0.3s;
+  }
+
+  @media (max-width: 450px) {
+    .hero-btn {
+      font-size: 2.7rem;
+      padding: 0.65rem 1.6rem;
+    }
+  }
+
+  .hero-btn:hover {
+    background-color: rgba(220, 135, 70, 0.91);
+    color: rgba(255, 225, 202, 0.97);
+    transform: scale(1.1);
+  }
+
+  /**Секция 2**/
+
+  .section-2-text {
+    text-align: center;
+    color: #ffdb9e;
+    font-size: 1.2rem;
+  }
+
+  .section-2-up-lines {
+    width: 100%;
+    height: 8.65rem;
+    fill: rgba(204, 69, 69, 0.23);
+    position: absolute;
+  }
+
+  .section-2-bg {
+    background-image: radial-gradient(at center center, rgba(198, 45, 86, 0.28) 2%, rgba(53, 8, 79, 0.2) 66%);
+  }
+
+  @media (max-width: 450px) {
+    .section-2-text {
+      font-size: 1.7rem;
+      line-height: 1.28;
+    }
+
+    .section-2-up-lines {
+      height: 10.35rem;
+    }
+  }
+
+  /**Секция 3**/
+
+  .section-3-title-shadow {
+    text-shadow: 0.1875rem 0rem 0.1875rem rgba(0, 0, 0, 0.49);
+  }
+
+  .section-3-personal-name {
+    font-size: 2.2rem;
+    font-weight: 300;
+    line-height: 1;
+    text-shadow: 0rem 0rem 0rem rgba(0, 0, 0, 0.84);
+    color: #ffdb9e;
+    padding-bottom: 0.8rem;
+  }
+
+  .section-3-personal-age {
+    font-size: 1.838rem;
+    font-weight: 300;
+    text-shadow: 0rem 0rem 0rem rgba(0, 0, 0, 0.84);
+    color: #ffdb9e;
+  }
+
+  .section-3-text {
+    font-size: 1.138rem;
+    letter-spacing: 0.0375rem;
+    color: #ffdb9e;
+  }
+
+  .section-3-Emilia-bg {
+    background-image: radial-gradient(
+      at center left,
+      rgba(198, 31, 76, 0.33) 16%,
+      rgba(76, 3, 64, 0.32) 50%
+    );
+  }
+
+  .section-3-Franz-bg {
+    background-image: radial-gradient(
+      at center right,
+      rgba(198, 31, 76, 0.35) 13%,
+      rgba(76, 3, 64, 0.32) 42%
+    );
+  }
+
+  .section-3-Herbert-bg {
+    background-image: radial-gradient(
+      at center left,
+      rgba(198, 31, 76, 0.36) 18%,
+      rgba(76, 3, 64, 0.32) 56%
+    );
+  }
+  
+  .section-3-Anastasi-bg {
+    background-image: radial-gradient(
+      at center right,
+      rgba(198, 31, 76, 0.32) 18%,
+      rgba(76, 3, 64, 0.32) 51%
+    );
+  }
+
+  .section-3-up-lines {
+    width: 100%;
+    height: 24.65rem;
+    fill: rgba(204, 69, 69, 0.21);
+    position: absolute;
+  }
+
+  .section-3-Franz-up-lines {
+    width: 100%;
+    height: 10.15rem;
+    fill: rgba(204, 69, 69, 0.17);
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .section-3-Herbert-up-lines {
+    left: 50%;
+    position: absolute;
+    transform: translateX(-50%);
+    width: 100%;
+    height: 11.625rem;
+    fill: rgba(204, 69, 69, 0.12);
+  }
+
+  .section-3-Anastasi-up-lines {
+    height: 13.425rem;
+    left: 50%;
+    position: absolute;
+    transform: translateX(-50%);
+    width: 100%;
+    fill: rgba(204, 69, 69, 0.12);
+  }
+
+  @media (max-width: 450px) {
+    .section-3-personal-name {
+      font-size: 3rem;
+      padding-bottom: 2.3rem;
+    }
+
+    .section-3-personal-age {
+      font-size: 1.538rem;
+    }
+
+    .section-3-text {
+      font-size: 1.438rem;
+      line-height: 1.58;
+    }
+
+    .section-3-Franz-up-lines {
+      height: 7.425rem;
+    }
+
+    .section-3-Herbert-up-lines {
+      transform: translateX(-50%) rotateY(180deg);
+      height: 7.425rem;
+      width: 100%;
+    }
+
+    .section-3-Anastasi-up-lines {
+      width: 100%;
+      height: 9.225rem;
+    }
+  }
+
+  /**Секция 4**/
+
+  .section-4-title-shadow {
+    text-shadow: 0.3125rem -0.25rem 0.1875rem rgba(0, 0, 0, 0.59);
+  }
+
+  .section-4-text {
+    font-weight: 300;
+    text-shadow: 0.0625rem 0.1875rem 0.1875rem rgba(0, 0, 0, 0.95);
+    color: #ffdfa5;
+    text-align: center;
+    font-size: 1.938rem;
+  }
+
+  .section-4-bg {
+    background-image:
+      linear-gradient(180deg, rgba(206, 14, 91, 0.29) 0%, rgba(0, 0, 0, 0) 69%),
+      linear-gradient(
+        180deg,
+        rgba(255, 221, 183, 0) 43%,
+        rgba(206, 14, 91, 0.29) 95%
+      );
+  }
+
+  .section-4-up-lines {
+    position: absolute;
+    transform: translateX(-50%);
+    width: 100%;
+  }
+
+  .section-4-up-line-1 {
+    left: 50%;
+    height: 6.688rem;
+    fill: rgba(204, 69, 69, 0.14);
+  }
+
+  .section-4-up-line-2 {
+    height: 5.925rem;
+    fill: rgba(204, 69, 69, 0.17);
+    transform: rotate(180deg);
+    top: 7.438rem;
+  }
+
+  .section-4-bottom-lines {
+    width: calc(174% + 0.0813rem);
+    height: 11.75rem;
+    fill: rgba(0, 0, 0, 0.89);
+    transform: rotate(180deg);
+    left: -50%;
+    position: absolute;
+  }
+
+  @media (max-width: 450px) {
+    .section-4-text {
+      font-size: 2.338rem;
+    }
+
+    .section-4-bg {
+      background-image:
+        linear-gradient(
+          180deg,
+          rgba(206, 14, 91, 0.29) 0%,
+          rgba(0, 0, 0, 0) 34%
+        ),
+        linear-gradient(
+          180deg,
+          rgba(255, 221, 183, 0) 83%,
+          rgba(206, 14, 91, 0.29) 95%
+        );
+    }
+
+    .section-4-up-line-2 {
+      height: 7.925rem;
+      top: 8.838rem;
+    }
+
+    .section-4-bottom-lines {
+      bottom: 0rem;
+      height: 10.85rem;
+    }
+  }
+
+  /**Фоновые пятна в 4 секции**/
+
+  .section-4-charming-heroes {
+    z-index: 10;
+  }
+
+  .section-4-charming-heroes::before {
+    content: "";
+    width: 96rem;
+    height: 15.75rem;
+    position: absolute;
+    top: 2.1rem;
+    left: -16rem;
+    background-image: radial-gradient(
+      at center center,
+      rgba(206, 14, 91, 0.29) 8%,
+      rgba(204, 69, 69, 0) 67%
+    );
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: -1;
+  }
+
+  .opportunity_live {
+    z-index: 10;
+  }
+
+  .opportunity_live::before {
+    content: "";
+    width: 91rem;
+    height: 17.75rem;
+    position: absolute;
+    top: 3.5rem;
+    left: -28rem;
+    background-image: radial-gradient(
+      at center center,
+      rgba(206, 14, 91, 0.29) 30%,
+      rgba(0, 0, 0, 0) 69%
+    );
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: -1;
+  }
+
+  @media (max-width: 450px) {
+    .section-4-charming-heroes::before {
+      content: "";
+      background-image: radial-gradient(
+        at center center,
+        rgba(206, 14, 91, 0.29) 8%,
+        rgba(204, 69, 69, 0) 67%
+      );
+      width: 34.088rem;
+      height: 34.188rem;
+      left: -2.6rem;
+    }
+
+    .opportunity_live::before {
+      content: "";
+      background-image: radial-gradient(
+        at center center,
+        rgba(206, 14, 91, 0.29) 8%,
+        rgba(204, 69, 69, 0) 67%
+      );
+      width: 34.088rem;
+      height: 34.188rem;
+      left: -2.6rem;
+    }
+  }
+
+  /**Фоновые пятна в 4 секции**/
+
+  /**Секция 5**/
+
+  .section-5-price-shadow {
+    text-shadow: 0.375rem 0rem 0.1875rem rgba(0, 0, 0, 0.95);
+  }
+
+  .section-5-btn {
+    background-color: rgba(193, 34, 74, 0.6);
+    color: #ffffff;
+    font-size: 2.213rem;
+    font-weight: 500;
+    padding: 0rem 1.5625rem 0rem 1.5625rem;
+    border-radius: 3.125rem;
+    width: fit-content;
+    transition:
+      color 0.3s,
+      transform 0.3s,
+      background-color 0.3s;
+  }
+
+  .section-5-btn:hover {
+    background-color: #fcb900;
+    color: rgba(255, 225, 202, 0.97);
+    transform: scale(1.1);
+  }
+
+  .section-5-price-shadow {
+    text-shadow: 0.375rem 0rem 0.1875rem rgba(0, 0, 0, 0.95);
+  }
+
+  @media (max-width: 450px) {
+    .section-5-btn {
+      font-size: 1.713rem;
+    }
+  }
+}
+
+@layer utilities {
+}
